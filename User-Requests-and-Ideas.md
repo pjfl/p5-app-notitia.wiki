@@ -19,3 +19,5 @@ Suggestions for consideration (not necessarily a feature requests)
 10. Just thinking that, perhaps as and when each rider completes a stage within the delivery process, i.e. arriving at the collection point, arriving at the destination point, he/she could simply click a button on the app which in turn notifies the system/controller automatically saving texts or calls and allowing accurate time recording?
 
 11. Add more reports to support exports for charts
+
+12. Allow for more than one package type per delivery request and quantities of each package type
