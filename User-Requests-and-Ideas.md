@@ -20,4 +20,3 @@ Suggestions for consideration (not necessarily a feature requests)
 
 11. Add more reports to support exports for charts
 
-12. Allow for more than one package type per delivery request and quantities of each package type
