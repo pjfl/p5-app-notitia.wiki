@@ -20,3 +20,4 @@ Suggestions for consideration (not necessarily a feature requests)
 
 11. Add more reports to support exports for charts
 
+12. In call logging, when you go back to edit an entered stage, it would be more intuitive if there was a bit of text saying "edit" or "update" rather than clicking on the persons name.  It wasn't clear to me at all that you could edit an entry after the fact.
