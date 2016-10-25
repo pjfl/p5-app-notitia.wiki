@@ -1,6 +1,6 @@
 Suggestions for consideration (not necessarily a feature requests)
 
-Suggestions that have been implemented have been removed. Closed issue can be seen [here](https://github.com/pjfl/p5-app-notitia/issues?q=is%3Aissue+is%3Aclosed)
+Suggestions that have been implemented have been removed. Closed issues can be seen [here](https://github.com/pjfl/p5-app-notitia/issues?q=is%3Aissue+is%3Aclosed)
  
 3. Distinct certifications for bike types: Deauville / Pan / FJR, and only allow those assignments
    - Response: Need more information. We could add courses / certification for bike types. We do not have a way of differentiating vehicle subtypes.
