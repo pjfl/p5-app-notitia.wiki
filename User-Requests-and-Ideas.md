@@ -9,8 +9,6 @@ Suggestions for consideration (not necessarily a feature requests)
 6. Can’t really explain it, but when there is a button in the app I think that better give the feeling that “this is working as it should, there is an error here, but it is for a specific reason, there isn’t anything wrong with the app, it is you.”
    - Response: It already does this. The are growler like notitifications in the bottom right corner which let you know when an action was performed successfully. The error messages let you know when something has gone wrong (but not what went wrong since the messages were dumbed down).
 
-7. Reminder email when you're booked on up-coming duties
-
 9. Auto-populate the "old password" field in password reset email
    - Response: But no, it's a security thing
 
