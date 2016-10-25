@@ -11,8 +11,6 @@ Suggestions for consideration (not necessarily a feature requests)
 
 7. Reminder email when you're booked on up-coming duties
 
-8. Button to show slots booked
-
 9. Auto-populate the "old password" field in password reset email
    - Response: But no, it's a security thing
 
