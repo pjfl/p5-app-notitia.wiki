@@ -14,9 +14,6 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 9. Auto-populate the "old password" field in password reset email
    - Response: But no, it's a security thing
 
-10. Just thinking that, perhaps as and when each rider completes a stage within the delivery process, i.e. arriving at the collection point, arriving at the destination point, he/she could simply click a button on the app which in turn notifies the system/controller automatically saving texts or calls and allowing accurate time recording?
-   - Response: Think I'm just going to go ahead and do this one.
-
 11. Add more reports to support exports for charts
    - Response: Need more information. Need to see the charts in question so that we can work out the required input format, but otherwise very doable.
 
