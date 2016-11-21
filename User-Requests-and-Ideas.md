@@ -19,3 +19,7 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 
 12. In call logging, when you go back to edit an entered stage, it would be more intuitive if there was a bit of text saying "edit" or "update" rather than clicking on the persons name.  It wasn't clear to me at all that you could edit an entry after the fact.
    - Response: The mouseover help text has been changed to include the word "edit". Elsewhere in the application "edit" links do appear in the same context so there is prior art. The call logging, which is newer code, is different for aesthetic reasons. It's providing a less cluttered look than older screens with the "edit" link. Throughout the application (in the dark theme), if it's coloured yellow then you can probably click on it and it may have mouseover help text as well.
+
+13. At some point, it's not infeasible that we'll need to allocate service cars as well as bikes. While not immediately a requirement, the driver slot might need to allow the same vehicle request and allocation options as bike slots.
+   - Response: This is an easy change to make. When it becomes a requirement create an issue for it
+ 
