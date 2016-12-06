@@ -3,7 +3,7 @@ Suggestions for consideration (not necessarily a feature requests)
 Suggestions that have been implemented have been removed. Closed issues can be seen [here](https://github.com/pjfl/p5-app-notitia/issues?q=is%3Aissue+is%3Aclosed)
  
 3. Distinct certifications for bike types: Deauville / Pan / FJR, and only allow those assignments
-   - Response: Need more information. We could add courses / certification for bike types. We do not have a way of differentiating vehicle subtypes.
+   - Response: Need more information. We could add courses / certification for bike types. We do not have a way of differentiating vehicle subtypes. Add certificate type to vehicle record. Rider requires vehicle certificate to get that type of vehicle assigned.
 
 6. Can’t really explain it, but when there is a button in the app I think that better give the feeling that “this is working as it should, there is an error here, but it is for a specific reason, there isn’t anything wrong with the app, it is you.”
    - Response: It already does this. There are growler like notifications in the bottom right corner which let you know when an action was performed successfully. The error messages let you know when something has gone wrong (but not what went wrong since the messages were dumbed down).
