@@ -19,4 +19,6 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 
 13. At some point, it's not infeasible that we'll need to allocate service cars as well as bikes. While not immediately a requirement, the driver slot might need to allow the same vehicle request and allocation options as bike slots.
    - Response: This is an easy change to make. When it becomes a requirement create an issue for it
- 
+
+14. Can we make a training videos with CamStudio. One for bike riders and drivers, one for controllers and one for the rota manager showing her how to use the application to assign vehicles to slots and events?
+   - Response: Excellent suggestion. This will be very useful going forward when it comes to teaching new members how to use the application
