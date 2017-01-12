@@ -22,3 +22,6 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 
 14. Can we make a training videos with CamStudio. One for bike riders and drivers, one for controllers and one for the rota manager showing her how to use the application to assign vehicles to slots and events?
    - Response: Excellent suggestion. This will be very useful going forward when it comes to teaching new members how to use the application
+
+15. When one mouseover's a page menu link, the info box that pops up has a red border making it look like a bit like an error / warning message instead of an info message
+   - Response: The red border is used around all dialogs and as a contrast colour throughout the application. Yellow implies a link that you can click on so making the border yellow would make no sense
