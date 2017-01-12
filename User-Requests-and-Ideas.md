@@ -25,3 +25,6 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 
 15. When one mouseover's a page menu link, the info box that pops up has a red border making it look like a bit like an error / warning message instead of an info message
    - Response: The red border is used around all dialogs and as a contrast colour throughout the application. Yellow implies a link that you can click on so making the border yellow would make no sense
+
+16. The small red letter within the month rota representing vehicle requested - its far too vivid.
+   - Response: True dat. Someone should create an issue about it
