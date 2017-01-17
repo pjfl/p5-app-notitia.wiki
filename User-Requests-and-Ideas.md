@@ -28,3 +28,6 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 
 16. The small red letter within the month rota representing vehicle requested - its far too vivid.
    - Response: True dat. Someone should create an issue about it
+
+17. A news ticker of some sort, visible to logged in users, where some role (new ticker_writer role perhaps) can add "breaking news" - "Bikes grounded due to high winds" -  that sort of thing, that scrolls across the top of the page. Probably ought to have a TTL so that the message can't be forgotten and let up indefinitely.
+
