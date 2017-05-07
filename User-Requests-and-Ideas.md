@@ -31,3 +31,4 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 
 17. A news ticker of some sort, visible to logged in users, where some role (new ticker_writer role perhaps) can add "breaking news" - "Bikes grounded due to high winds" -  that sort of thing, that scrolls across the top of the page. Probably ought to have a TTL so that the message can't be forgotten and let up indefinitely.
 
+18. Ad-hoc messages/information screen at login. If we wanted to announce a future event (site will be offline for maintenance at 9pm for instance) a simple way of doing so that doesn't look like any other information page would be useful - a popup dialog when you log in for instance. Or a contrasting colour strip along the top of the page (a bit like the ticker above I guess, only static text.
