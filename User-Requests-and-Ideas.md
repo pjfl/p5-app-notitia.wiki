@@ -17,9 +17,6 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 12. In call logging, when you go back to edit an entered stage, it would be more intuitive if there was a bit of text saying "edit" or "update" rather than clicking on the persons name.  It wasn't clear to me at all that you could edit an entry after the fact.
    - Response: The mouseover help text has been changed to include the word "edit". Elsewhere in the application "edit" links do appear in the same context so there is prior art. The call logging, which is newer code, is different for aesthetic reasons. It's providing a less cluttered look than older screens with the "edit" link. Throughout the application (in the dark theme), if it's coloured yellow then you can probably click on it and it may have mouseover help text as well.
 
-13. At some point, it's not infeasible that we'll need to allocate service cars as well as bikes. While not immediately a requirement, the driver slot might need to allow the same vehicle request and allocation options as bike slots.
-   - Response: This is an easy change to make. When it becomes a requirement create an issue for it
-
 14. Can we make a training videos with CamStudio. One for bike riders and drivers, one for controllers and one for the rota manager showing her how to use the application to assign vehicles to slots and events?
    - Response: Excellent suggestion. This will be very useful going forward when it comes to teaching new members how to use the application
 
@@ -32,3 +29,8 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 17. A news ticker of some sort, visible to logged in users, where some role (new ticker_writer role perhaps) can add "breaking news" - "Bikes grounded due to high winds" -  that sort of thing, that scrolls across the top of the page. Probably ought to have a TTL so that the message can't be forgotten and let up indefinitely.
 
 18. Ad-hoc messages/information screen at login. If we wanted to announce a future event (site will be offline for maintenance at 9pm for instance) a simple way of doing so that doesn't look like any other information page would be useful - a popup dialog when you log in for instance. Or a contrasting colour strip along the top of the page (a bit like the ticker above I guess, only static text.
+
+19. Assigned vehicle colour contract (sic) makes it very difficult to read.
+    - Response: True dat. Vehicle colours are assigned by the rota manager who is, I
+    believe, colour blind. TODO: We could implement a forground color
+    contrast algorithm
