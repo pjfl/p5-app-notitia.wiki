@@ -31,6 +31,4 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 18. Ad-hoc messages/information screen at login. If we wanted to announce a future event (site will be offline for maintenance at 9pm for instance) a simple way of doing so that doesn't look like any other information page would be useful - a popup dialog when you log in for instance. Or a contrasting colour strip along the top of the page (a bit like the ticker above I guess, only static text.
 
 19. Assigned vehicle colour contract (sic) makes it very difficult to read.
-    - Response: True dat. Vehicle colours are assigned by the rota manager who is, I
-    believe, colour blind. TODO: We could implement a forground color
-    contrast algorithm
+    - Response: True dat. We could implement a forground color contrast algorithm
