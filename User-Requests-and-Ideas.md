@@ -30,3 +30,4 @@ Suggestions that have been implemented have been removed. Closed issues can be s
 
 18. Ad-hoc messages/information screen at login. If we wanted to announce a future event (site will be offline for maintenance at 9pm for instance) a simple way of doing so that doesn't look like any other information page would be useful - a popup dialog when you log in for instance. Or a contrasting colour strip along the top of the page (a bit like the ticker above I guess, only static text.
 
+19. Calls to our on call number generate notification email to a mailbox. It would be useful to the controllers if we could display the call history by scraping these emails - connect to an imap account, read the latest emails and parse out the calling number and time, and display those data on a controller-accessible page in the app.
